@@ -8,7 +8,7 @@ When an author requests extension or lifting of an ETD embargo, this change can 
 
 ### Special notes
 
-If the embargo request doesn't fit the caveats listed above, the embargo can still be changed by a developer, following the [instructions here](https://github.com/sul-dlss/hydra_etd/wiki/Embargo-changes-by-Developer).
+If the embargo request doesn't fit the caveats listed above, the embargo can still be changed by a developer, following the [instructions here](https://github.com/sul-dlss/hydra_etd/wiki/Embargo-changes-by-Developer) **Need new link when this page is revised/migrated to the heracles wiki**.
 
 Those requests would typically fall into one of the following categories:
 * an embargo change request happens to be caught after Registrar approval but before cataloging/accessioning is complete (this would definitely be a unique request, as such changes are typically not allowed after the student submits an ETD)
