@@ -45,6 +45,10 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 - [Re-post ETD per Registrar request](https://github.com/sul-dlss/heracles-etd/wiki/Re-post-ETD-per-Registrar-request-in-prod-or-in-test)
 - [Adding readers to an ETD submission](https://github.com/sul-dlss/heracles-etd/wiki/Adding-readers-to-an-ETD-submission)
 
+### Requires developer assistance
+
+- [Verify Augmented PDF or "Signature Pages"]()
+
 ## Testing
 
 ### Do-able by Service Manager
