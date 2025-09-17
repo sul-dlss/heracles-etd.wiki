@@ -47,3 +47,5 @@ ls -l [Settings.file_uploads_root]/q2/0z/q20zb3qhqp3sp3mqn63qx31wm1xs
 file [Settings.file_uploads_root]/q2/0z/q20zb3qhqp3sp3mqn63qx31wm1xs
 [Settings.file_uploads_root]/q2/0z/q20zb3qhqp3sp3mqn63qx31wm1xs: PDF document, version 1.4, 1 pages
 ```
+
+If any of these steps fail, move onto [[Generate augmented PDF or SignaturePage]]
