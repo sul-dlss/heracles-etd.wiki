@@ -28,6 +28,7 @@ submission.augmented_dissertation_file.attach(io: File.open(augmented_file_path)
 
 ## Verify the attachment
 
+And go back to https://github.com/sul-dlss/heracles-etd/wiki/Verify-augmented-pdf
 
 ```
 heracles-etd(prod)> submission.augmented_dissertation_file.blob
