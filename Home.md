@@ -47,7 +47,7 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 
 ### Requires Dev Help
 
-- [[Verify Augmented PDF or "Signature Pages"]]
+- [Verify Augmented PDF or "Signature Pages"](https://github.com/sul-dlss/heracles-etd/wiki/Verify-augmented-pdf)
 
 ## Testing
 
