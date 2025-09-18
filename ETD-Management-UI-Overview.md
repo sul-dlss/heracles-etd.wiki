@@ -31,5 +31,5 @@ On the [landing page](https://etd.stanford.edu/admin/), the top toolbar lists th
     * **Catkey** links to the ETD in SearchWorks.
 
 ## Special note about the ETD Management UI and embargo change requests
-* DOR is the canonical record for embargo dates. See the heading [Additional follow-on tasks as required](https://github.com/sul-dlss/hydra_etd/wiki/ETD-embargo-change-requests#additional-follow-on-tasks-as-required) on the _ETD embargo change request_ wiki page for more information.
+* DOR is the canonical record for embargo dates. See the heading [Additional follow-on tasks as required](https://github.com/sul-dlss/heracles-etd/wiki/ETD-embargo-change-requests#additional-follow-on-tasks-as-required) on the _ETD embargo change request_ wiki page for more information.
 
