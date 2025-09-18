@@ -8,7 +8,7 @@ NOTE: See [Inconsistencies in ETD Datastreams, July 2020](https://docs.google.co
 
 The ETD Management UI is the administrative view for the ETD database. It has been configured for ease of use by the ETD Service manager, and it is a key reference used for [troubleshooting](https://github.com/sul-dlss/heracles-etd/wiki/ETD-troubleshooting-guide) and a tool used for [testing](https://github.com/sul-dlss/heracles-etd/wiki/Working-with-an-ETD). 
 
-Any ETD in production can be edited - after the student has submitted it - by the DLSS [workgroup](https://github.com/sul-dlss/hydra_etd/wiki/Workgroup-management) sdr:etds-sul-staff, and **this must be used with caution** for selected actions only, as covered in various wiki pages for different types of remediation actions.
+Any ETD in production can be edited - after the student has submitted it - by the DLSS [workgroup](https://github.com/sul-dlss/heracles-etd/wiki/Workgroup-management) sdr:etds-sul-staff, and **this must be used with caution** for selected actions only, as covered in various wiki pages for different types of remediation actions.
 
 * ETD Management UI - [stage](https://etd-stage.stanford.edu/admin/)
 * ETD Management UI - [prod](https://etd.stanford.edu/admin/)
