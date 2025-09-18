@@ -27,8 +27,8 @@ The [main wiki](https://github.com/sul-dlss/heracles-etd/wiki) for this github r
 * NOTE: The above list is not exhaustive.
 
 ### What to monitor
-* [ETD DB dasboard](https://etd.stanford.edu/admin/url) - keep an eye on ETDs in the various stages of processing. In particular just after the quarterly submission date, make sure that all in process steps display "0" after a few days. The processing queues should clear out unless there is a stuck ETD. Watch out for this.
-* Honeybadger alerts for heracles-etd
+* [ETD DB dasboard](https://etd.stanford.edu/admin/url) - keep an eye on ETDs in the various stages of processing. In particular just after the quarterly submission date, make sure that all in process steps display "0" after a few days. The processing queues should clear out unless there is a stuck ETD that requires manual intervention. Watch out for this.
+* Honeybadger alerts for heracles-etds
 * Emails to Service Manager from Registrar, or occasionally from students directly
 * Emails to Service Manager from various SUL staff, for example re cataloging issues
 * Emails sent to: sul-dlss-etds@lists.stanford.edu
