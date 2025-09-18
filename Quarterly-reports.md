@@ -35,4 +35,4 @@ Coordinate library consumers of quarterly reports are maintained on this [ETD co
 
 Access to quarterly reports is governed by workgroups, managed by the ETD Service Manager. The workgroup **sdr:etds-sul-staff** can create quarterly reports. The workgroup **sdr:etds-quarterly-reports** consists of coordinate library staff who require quarterly report access; they are able to view and download quarterly reports.
 
-For more information about ETD workgroups, please refer to the [Workgroup management](https://github.com/sul-dlss/hydra_etd/wiki/Workgroup-management) page.
+For more information about ETD workgroups, please refer to the [Workgroup management](https://github.com/sul-dlss/heracles-etd/wiki/Workgroup-management) page.
