@@ -12,7 +12,7 @@ It is important to note the key role that the ETD Service Manager plays in notic
 
 Daily monitoring (under "What to monitor" below) is essential, with an especially attentive eye during the last 2 weeks of each quarterly submission deadline, and the week following the submission deadline.
 
-The [main wiki](https://github.com/sul-dlss/hydra_etd/wiki) for this github repository contains links to many common types of issues along with instructions on how to remediate them.
+The [main wiki](https://github.com/sul-dlss/heracles-etd/wiki) for this github repository contains links to many common types of issues along with instructions on how to remediate them.
 
 ### Common problems to watch out for
 
@@ -27,10 +27,10 @@ The [main wiki](https://github.com/sul-dlss/hydra_etd/wiki) for this github repo
 * NOTE: The above list is not exhaustive.
 
 ### What to monitor
-* [APO for ETDs](https://argo.stanford.edu/catalog?f%5Bnonhydrus_apo_title_ssim%5D%5B%5D=ETDs&search_field=text) - Argo workflow grid, processing status facet
-* Honeybadger alerts for hydra-etds
+* [ETD DB dasboard](https://etd.stanford.edu/admin/url) - keep an eye on ETDs in the various stages of processing. In particular just after the quarterly submission date, make sure that all in process steps display "0" after a few days. The processing queues should clear out unless there is a stuck ETD. Watch out for this.
+* Honeybadger alerts for heracles-etd
 * Emails to Service Manager from Registrar, or occasionally from students directly
-* Emails to Service Manager from various SUL staff, for example from Vitus Tang re cataloging issues
+* Emails to Service Manager from various SUL staff, for example re cataloging issues
 * Emails sent to: sul-dlss-etds@lists.stanford.edu
 
 ### Troubleshooting environments
