@@ -32,7 +32,7 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 
 - [ETD Management UI Overview](https://github.com/sul-dlss/heracles-etd/wiki/ETD-Management-UI-Overview)
 - [ETD troubleshooting guide](https://github.com/sul-dlss/heracles-etd/wiki/ETD-troubleshooting-guide) - for the ETD Service Manager
-- [Quarterly reports](hhttps://github.com/sul-dlss/heracles-etd/wiki/Quarterly-reports)
+- [Quarterly reports](https://github.com/sul-dlss/heracles-etd/wiki/Quarterly-reports)
 - [Registrar approval process in Axess](https://github.com/sul-dlss/heracles-etd/wiki/Registrar-approval-process-in-Axess)
 - [Stakeholder communications](https://github.com/sul-dlss/heracles-etd/wiki/Stakeholder-communications)
 - [Workgroup management](https://github.com/sul-dlss/heracles-etd/wiki/Workgroup-management)
