@@ -34,7 +34,7 @@ The [main wiki](https://github.com/sul-dlss/heracles-etd/wiki) for this github r
 * Emails sent to: sul-dlss-etds@lists.stanford.edu
 
 ### Troubleshooting environments
-* [APO for ETDs](https://argo.stanford.edu/catalog?f%5Bnonhydrus_apo_title_ssim%5D%5B%5D=ETDs&search_field=text) - Argo workflow grid, processing status facet
+* * [ETD DB dasboard](https://etd.stanford.edu/admin/url) - keep an eye on ETDs in the various stages of processing. In particular just after the quarterly submission date, make sure that all in process steps display "0" after a few days. The processing queues should clear out unless there is a stuck ETD that requires manual intervention. Watch out for this.
 * [ETD Management Database](https://etd.stanford.edu/admin/dashboard)
   * The ETD DB administrative dashboard contains a list of all the ETD status/processing steps, along with click-through links for every ETD in each category. This should be relied upon for tracking ETD status. NOTE: In the Aug/Sept 2025 ETD work cycle, the decision was made to retire the ETD workflow grid in Argo and instead rely upon the ETD DB administrative dashboard, which essentially contains the same information.
 
