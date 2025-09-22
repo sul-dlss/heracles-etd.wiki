@@ -57,7 +57,8 @@ submission.dissertation_file.blob
 Step 2: SCP the file to your laptop:
 
 ```
-scp etd@sul-hydra-etd-prod:/opt/app/etd/workspace/3n/ec/3necl4magnubxbmvcqnz4nafcloc Marquez\ PhD\ Thesis-Submitted.pdf
+> scp etd@sul-hydra-etd-prod:/opt/app/etd/workspace/3n/ec/3necl4magnubxbmvcqnz4nafcloc Marquez\ PhD\ Thesis-Submitted.pdf
+> hexapdf info --check Marquez\ PhD\ Thesis-Submitted.pdf
 File name:          Marquez PhD Thesis-Submitted.pdf
 File size:          7437019 bytes
 Author:             Andres Marquez
