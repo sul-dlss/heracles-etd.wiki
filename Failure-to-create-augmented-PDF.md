@@ -76,4 +76,4 @@ If it looks like the automatic retry went awry, and created an augmented PDF tha
 
 If you do any further manual remediation/generation, _you should also confirm that the resulting augmented PDF is viewable without error, that the signature pages have been inserted as the new 2nd and 3rd pages, and that the rest of the pages match the original_.
 
-Once the augmented PDF has been generated correctly, please refer to the following documentation to diagnose and fix any problems related to the dissertation content being accessioned before the augmented PDF was generated (which can happen if the registrar approves the dissertation before the augmented PDF is fixed): [[Fix Augmented PDF and or "Signature Pages"]]
+Once the augmented PDF has been generated correctly, please refer to the following documentation to diagnose and fix any problems related to the dissertation content being accessioned before the augmented PDF was generated (which can happen if the registrar approves the dissertation before the augmented PDF is fixed): [Fix Augmented PDF and or "Signature Pages"](https://github.com/sul-dlss/heracles-etd/wiki/Generate-augmented-PDF-or-SignaturePage)
