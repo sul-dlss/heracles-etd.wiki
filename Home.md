@@ -58,7 +58,7 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 
 ### Requires Dev Help
 
-- [End-to-end testing procedure in etd-uat](https://github.com/sul-dlss/heracles-etd/wiki/End-to-End-Testing-Procedure-in-etd-uat)
+- [[Registrar UAT Testing]]
 
 ## Data/APIs
 
