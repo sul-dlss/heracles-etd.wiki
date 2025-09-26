@@ -14,6 +14,12 @@ Go to: https://etd.stanford.edu/admin/submissions (or in test: https://etd-test.
 
 ![Repost step 2-3](https://github.com/user-attachments/assets/094b9a3a-7e15-4772-9719-40c86c6ea9a5)
 
+***********
+
+![Repost step 4](https://github.com/user-attachments/assets/53d6be21-dcf0-4987-8e95-40fe26efa727)
+
+
+
 
 
 
