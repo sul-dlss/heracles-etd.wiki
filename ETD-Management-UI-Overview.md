@@ -15,7 +15,7 @@ Any ETD in production can be edited - after the student has submitted it - by th
 
 ## ETD Management UI Components
 
-<img width="1312" height="575" alt="Screenshot 2025-09-15 at 2 08 04 PM" src="https://github.com/user-attachments/assets/f5e6dad8-5367-4a64-a4d1-85ee7f89912a" />
+![Screenshot 2025-09-26 at 2 51 19 PM](https://github.com/user-attachments/assets/7921cba6-226e-43f1-8e95-513a7fabbe86)
 
 On the [landing page](https://etd.stanford.edu/admin/), the top toolbar lists the main access points to the ETD data.
 
