@@ -18,7 +18,7 @@ NOTE: From  Fall 2009 when the ETD service commenced, through Fall 2018 - term c
 
 ### Example
 
-![Screen Shot 2020-09-14 at 8 00 09 AM](https://user-images.githubusercontent.com/3210225/93102533-71842380-f660-11ea-87eb-088ec80d5aa7.png)
+![Screenshot 2025-09-26 at 3 10 52 PM](https://github.com/user-attachments/assets/54da6e7e-744b-4a8e-a24c-eb527a13f91e)
 
 
 NOTE 1: The ETDs included in the report will be all those approved by the Registrar within the date range selected.
