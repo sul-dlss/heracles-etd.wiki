@@ -27,7 +27,7 @@ NOTE 2: If you make a mistake, you can simply edit the report by clicking on the
 
 NOTE 3: In the quarterly report table, the time label will change to PDT or PST concurrent with the local semi-annual time change and the time displayed will show the 12-hr clock, with AM or PM as appropriate.
 
-NOTE 4: Refer to the official Stanford University [academic calendar](https://registrar.stanford.edu/academic-calendar) for accurate date selection.
+NOTE 4: Refer to the official Stanford University [academic calendar](https://approaching.stanford.edu/first-years/advising-enrollment/academic-calendar) for accurate date selection.
 
 ## Quarterly report access
 
