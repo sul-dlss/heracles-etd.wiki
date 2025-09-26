@@ -17,18 +17,16 @@ Any ETD in production can be edited - after the student has submitted it - by th
 
 ![Screenshot 2025-09-26 at 2 51 19 PM](https://github.com/user-attachments/assets/7921cba6-226e-43f1-8e95-513a7fabbe86)
 
-On the [landing page](https://etd.stanford.edu/admin/), the top toolbar lists the main access points to the ETD data.
-
-* The [landing page](https://etd.stanford.edu/admin/) displays the current progress of ETDs awaiting various stages of processing, with total counts for each category. A link to the Argo workflow grid for ETDs in process is also provided. The most relevant workflows for monitoring and troubleshooting are etdSubmitWF and accessionWF.
-* The [quarterly reports page](https://etd.stanford.edu/admin/reports) contains all quarterly reports since the launch of the ETD service in 2009. Detailed documentation for [quarterly reports](https://github.com/sul-dlss/hydra_etd/wiki/Quarterly-reports) is available.
-* The [readers page](https://etd.stanford.edu/admin/readers) contains a table listing all ETD readers for ETDs submitted since the ETD service launch in 2009; it is also searchable. This page is used to add readers if needed, as documented [here](https://github.com/sul-dlss/hydra_etd/wiki/Adding-readers-to-an-ETD-submission).
+* The [landing page (or dashboard)](https://etd.stanford.edu/admin/) displays the current progress of ETDs awaiting various stages of processing, with total counts for each category. 
+* The [quarterly reports page](https://etd.stanford.edu/admin/reports) contains all quarterly reports since the launch of the ETD service in 2009. Detailed documentation for [quarterly reports](https://github.com/sul-dlss/heracles-etd/wiki/Quarterly-reports) is available.
+* The [readers page](https://etd.stanford.edu/admin/readers) contains a table listing all ETD readers for ETDs submitted since the ETD service launch in 2009; it is also searchable. This page is used to add readers if needed, as documented [here](https://github.com/sul-dlss/heracles-etd/wiki/Adding-readers-to-an-ETD-submission).
 * The [submissions page](https://etd.stanford.edu/admin/submissions) is the place to view a list of and search for any ETD submitted and approved by the Registrar since the launch of the ETD service in 2009.
   * Each ETD has links in the following columns:
     * **Id** links to a display of every field for that particular ETD, as the table display only lists a sub-set of the data available.
       * NOTE: The following hidden link can be used to view the full list of ETDs submitted since the launch of the ETD service in 2009, with all data columns displayed: https://etd.stanford.edu/admin/full_submissions
     * **Druid** links to the ETD in Argo.
     * **Dissertation ID** links to the admin view for the ETD for the ETD application.
-    * **Catkey** links to the ETD in SearchWorks.
+    * **FolioID** links to the ETD in SearchWorks.
 
 ## Special note about the ETD Management UI and embargo change requests
 * DOR is the canonical record for embargo dates. See the heading [Additional follow-on tasks as required](https://github.com/sul-dlss/heracles-etd/wiki/ETD-embargo-change-requests#additional-follow-on-tasks-as-required) on the _ETD embargo change request_ wiki page for more information.
