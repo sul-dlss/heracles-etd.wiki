@@ -26,9 +26,3 @@ Go to: https://etd.stanford.edu/admin/submissions (or in test: https://etd-test.
 
 ![Repost step 6](https://github.com/user-attachments/assets/972e18bc-3f96-4495-bc86-56d577a3de7e)
 
-
-
-
-
-![Screen Shot 2020-07-29 at 1 24 42 PM](https://user-images.githubusercontent.com/3210225/88850579-7409e700-d1a0-11ea-97f6-9df8a5015048.png)
-![Screen Shot 2020-07-29 at 1 24 58 PM](https://user-images.githubusercontent.com/3210225/88850595-78360480-d1a0-11ea-8621-7c7002eaac09.png)
