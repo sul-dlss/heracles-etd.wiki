@@ -31,7 +31,6 @@ The [main wiki](https://github.com/sul-dlss/heracles-etd/wiki) for this github r
 * Honeybadger alerts for heracles-etds
 * Emails to Service Manager from Registrar, or occasionally from students directly
 * Emails to Service Manager from various SUL staff, for example re cataloging issues
-* Emails sent to: sul-dlss-etds@lists.stanford.edu
 
 ### Troubleshooting environments
 * [ETD Management Database](https://etd.stanford.edu/admin/dashboard)
