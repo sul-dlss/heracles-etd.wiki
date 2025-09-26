@@ -6,13 +6,6 @@ When an author requests extension or lifting of an ETD embargo, this change can 
 * **the ETD must be accessioned**
 * **for an extension, remember that the maximum combined duration of any embargo - by policy - is two years, unless petitioned by the author and approved by the Committee on Graduate Studies Subcommittee on Exceptions**
 
-### Special notes
-
-If the embargo request doesn't fit the caveats listed above, the embargo can still be changed by a developer, following the [instructions here](https://github.com/sul-dlss/hydra_etd/wiki/Embargo-changes-by-Developer) **Need new link when this page is revised/migrated to the heracles wiki**.
-
-Those requests would typically fall into one of the following categories:
-* an embargo change request happens to be caught after Registrar approval but before cataloging/accessioning is complete (this would definitely be a unique request, as such changes are typically not allowed after the student submits an ETD)
-
 ## How to complete an embargo change
 
 1. Record the change request by creating a heracles_etd github ticket
