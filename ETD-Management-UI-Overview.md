@@ -22,8 +22,7 @@ Any ETD in production can be edited - after the student has submitted it - by th
 * The [readers page](https://etd.stanford.edu/admin/readers) contains a table listing all ETD readers for ETDs submitted since the ETD service launch in 2009; it is also searchable. The [Adding readers to an ETD submission page](https://github.com/sul-dlss/heracles-etd/wiki/Adding-readers-to-an-ETD-submission) documents how to add a new reader if needed.
 * The [submissions page](https://etd.stanford.edu/admin/submissions) is the place to view a list of and search for any ETD submitted and approved by the Registrar since the launch of the ETD service in 2009.
   * Each ETD has links in the following columns:
-    * **Id** links to a display of every field for that particular ETD, as the table display only lists a sub-set of the data available.
-      * NOTE: The following hidden link can be used to view the full list of ETDs submitted since the launch of the ETD service in 2009, with all data columns displayed: https://etd.stanford.edu/admin/full_submissions
+    * **Id** links to a vertical display of every field for that particular ETD.
     * **Druid** links to the ETD in Argo.
     * **Dissertation ID** links to the admin view for the ETD for the ETD application.
     * **FolioID** links to the ETD in SearchWorks.
