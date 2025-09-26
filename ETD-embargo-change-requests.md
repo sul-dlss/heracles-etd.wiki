@@ -28,7 +28,7 @@ Those requests would typically fall into one of the following categories:
 
 ## Additional follow-on tasks, as required
 1. If a student requests an embargo extension which fits the following: extension of a 6 month embargo to 1 year, or extension of a 1 year embargo to two years, then the ETD record in the the ETD Management DB should be edited accordingly, as follows:
-* Go to: https://etd.stanford.edu/admin/full_submissions
+* Go to: https://etd.stanford.edu/admin/submissions
 * Locate the ETD by druid search
 * Click on "Edit full submissions in the upper right-hand corner of the screen
 * Navigate to the Embargo field
