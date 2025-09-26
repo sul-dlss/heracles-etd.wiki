@@ -25,7 +25,7 @@ Any ETD in production can be edited - after the student has submitted it - by th
     * **Id** links to a vertical display of every field for that particular ETD.
     * **Druid** links to the ETD in Argo.
     * **Dissertation ID** links to the admin view for the ETD for the ETD application.
-    * **FolioID** links to the ETD in SearchWorks.
+    * **Folio Instance HRID** links to the ETD in SearchWorks.
 
 ## Special note about the ETD Management UI and embargo change requests
 * DOR is the canonical record for embargo dates. See the heading [Additional follow-on tasks as required](https://github.com/sul-dlss/heracles-etd/wiki/ETD-embargo-change-requests#additional-follow-on-tasks-as-required) on the _ETD embargo change request_ wiki page for more information.
