@@ -31,4 +31,4 @@ When an author requests extension or lifting of an ETD embargo, this change can 
 2. If a student requests an embargo extension to a **specific date** which is **not** as described in number 1, above (or they request an immediate embargo lift), you can't edit the record in the ETD Management UI, as it will only accept one of the following 3 parameters: "6 months" "1 year" "2 years". 
 3. Bottom line, 
 * For embargo dates, the DOR record is the canonical record
-* This is why it is important to create a github ticket in the hydra_etd repo for each embargo request change that is received, as important backup documentation.
+* This is why it is important to create a github ticket in the heracles_etd repo for each embargo request change that is received, as important backup documentation.
