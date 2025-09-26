@@ -36,7 +36,7 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 - [Registrar approval process in Axess](https://github.com/sul-dlss/heracles-etd/wiki/Registrar-approval-process-in-Axess)
 - [Stakeholder communications](https://github.com/sul-dlss/heracles-etd/wiki/Stakeholder-communications)
 - [Workgroup management](https://github.com/sul-dlss/heracles-etd/wiki/Workgroup-management)
-- [Creating a DOI for an ETD](https://github.com/sul-dlss/heracles-etd/wiki/Creating-a-DOI-for-an-ETD-submitted-prior-to-18-September-2025) - requires other staff assistance
+- [Creating a DOI for an ETD submitted prior to 18 Sept 2025](https://github.com/sul-dlss/heracles-etd/wiki/Creating-a-DOI-for-an-ETD-submitted-prior-to-18-September-2025) - requires other staff assistance
 
 ## Remediation
 
