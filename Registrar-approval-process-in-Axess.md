@@ -20,6 +20,6 @@ Stanford Libraries lacks a measure of transparency into this process, so it is h
 
 ![Registrar 4](https://user-images.githubusercontent.com/3210225/93005678-16d7b400-f508-11ea-8716-782f0277f3c3.png)
 
-3. If the ETD is approved, it proceeds to the next step in the ETD workflow, which is the submit-marc step. This is when a stub MARC record is created in the Stanford Libraries Symphony catalog.
+3. If the ETD is approved, it proceeds to the next step in the ETD workflow, which is the Folio step. This is when a stub Folio record is created in the Stanford Libraries Symphony catalog.
 4. If the ETD is rejected (a rarity at this point in the process), the Registrar is responsible for communication with the student, with the support of the relevant academic department.
 5. If the ETD is rejected with modification, the student corrects the items as stipulated by the Registrar, and then uploads and submits a corrected version of their ETD PDF. The PDF then proceeds through the workflow as outlined in step number 3, above.
