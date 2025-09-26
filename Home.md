@@ -52,10 +52,6 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 
 ## Testing
 
-### Do-able by Service Manager
-
-- [Submit through Registrar Approval Testing Procedure in etd-stage](https://github.com/sul-dlss/heracles-etd/wiki/Submit-through-Registrar-Approval-Testing-Procedure-in-etd-stage)
-
 ### Requires Dev Help
 
 - [[Registrar UAT Testing]]
