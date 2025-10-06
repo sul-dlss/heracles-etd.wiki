@@ -1,4 +1,4 @@
-When an ETD author has an issue - especially, but not exclusively about requesting an embargo extension - they may contact several different Stanford staff with the same question: the Registrar, the edissertations list, a SU help ticket, the SUL reference desk, the SUL Office of Scholarly Communications, etc.
+When an ETD author has an issue - especially, but not exclusively about requesting an embargo extension - they may contact several different Stanford staff with the same question: the Registrar, the edissertations list, a SU help ticket, the SUL reference desk, the SUL Office of Scholarly Communications, the ETD service manager, etc.
 
 * **It is important for us at SUL to make sure we're talking amongst ourselves and looping in the Registrar, so we know who said what to whom. A well-coordinated response is key. This reduces ETD author confusion and ensures we're providing the best support possible.**
 * A few times a year we typically see questions regarding an embargo extension. For embargo policies and how-tos, please refer to [ETD embargo change requests](https://github.com/sul-dlss/heracles-etd/wiki/ETD-embargo-change-requests).
