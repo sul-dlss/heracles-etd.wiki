@@ -7,7 +7,7 @@ When an author requests extension or lifting of an ETD embargo, this change can 
 * **for an extension, remember that the maximum combined duration of any embargo - by policy - is two years, unless petitioned by the author and approved by the Committee on Graduate Studies Subcommittee on Exceptions**
 
 ## How to complete an embargo change
-_Special note: if you are extending an embargo beyond the total 2-year duration allowed, you must make sure the extension has been approved by the Committee on Graduate Studies Subcommittee on Exceptions._
+_Reminder: if you are extending an embargo beyond the total 2-year duration allowed, you must make sure the extension has been approved by the Committee on Graduate Studies Subcommittee on Exceptions._
 1. Record the change request by creating a heracles-etd github ticket
 2. Find the ETD record in Argo
 3. Click the "Open for modification" button (provided its current version is closed and there are no open workflow steps or other errors; if the object is in this state, check with the SDR Operations Manager)
