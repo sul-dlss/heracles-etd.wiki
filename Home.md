@@ -36,6 +36,7 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 - [Registrar approval process in Axess](https://github.com/sul-dlss/heracles-etd/wiki/Registrar-approval-process-in-Axess)
 - [Special student requests & Registrar collaboration](https://github.com/sul-dlss/heracles-etd/wiki/Special-student-requests-&-Registrar-collaboration)
 - [Stakeholder communications](https://github.com/sul-dlss/heracles-etd/wiki/Stakeholder-communications)
+- [Supplemental files exceeding 20 in number and or 1 GB each max](
 - [Workgroup management](https://github.com/sul-dlss/heracles-etd/wiki/Workgroup-management)
 
 ## Remediation
