@@ -23,6 +23,7 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 
 - [README](https://github.com/sul-dlss/heracles-etd/blob/master/README.md)
 - [ETD Devops Docs](https://github.com/sul-dlss/DevOpsDocs/tree/master/projects/etd/heracles-etd)
+- [Working with an ETD](https://github.com/sul-dlss/heracles-etd/wiki/Working-with-an-ETD)
 
 ## Workflows
 
