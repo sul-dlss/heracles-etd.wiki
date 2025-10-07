@@ -36,19 +36,17 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 - [Registrar approval process in Axess](https://github.com/sul-dlss/heracles-etd/wiki/Registrar-approval-process-in-Axess)
 - [Stakeholder communications](https://github.com/sul-dlss/heracles-etd/wiki/Stakeholder-communications)
 - [Workgroup management](https://github.com/sul-dlss/heracles-etd/wiki/Workgroup-management)
-- [Creating a DOI for an ETD submitted prior to 18 Sept 2025](https://github.com/sul-dlss/heracles-etd/wiki/Creating-a-DOI-for-an-ETD-submitted-prior-to-18-September-2025) - requires other staff assistance
-
-
 
 ## Remediation
 
 ### Do-able by Service Manager
 
-- [Re-post ETD per Registrar request](https://github.com/sul-dlss/heracles-etd/wiki/Re-post-ETD-per-Registrar-request-in-prod-or-in-test)
 - [Accommodating author name change requests](https://github.com/sul-dlss/heracles-etd/wiki/Accommodating-author-name-change-requests)
 - [Adding readers to an ETD submission](https://github.com/sul-dlss/heracles-etd/wiki/Adding-readers-to-an-ETD-submission)
+- [Creating a DOI for an ETD submitted prior to 18 Sept 2025](https://github.com/sul-dlss/heracles-etd/wiki/Creating-a-DOI-for-an-ETD-submitted-prior-to-18-September-2025) - requires other staff assistance
 - [Editing the ETD production DB](https://github.com/sul-dlss/heracles-etd/wiki/Editing-the-ETD-production-DB)
 - [ETD embargo change requests](https://github.com/sul-dlss/heracles-etd/wiki/ETD-embargo-change-requests)
+- [Re-post ETD per Registrar request](https://github.com/sul-dlss/heracles-etd/wiki/Re-post-ETD-per-Registrar-request-in-prod-or-in-test)
 
 ### Requires Dev Help
 
