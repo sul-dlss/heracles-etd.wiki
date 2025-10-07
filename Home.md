@@ -52,7 +52,7 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 
 ### Requires Dev Help
 
-- [Verify Augmented PDF (aka "Signature Pages")](https://github.com/sul-dlss/heracles-etd/wiki/Verify-augmented-pdf)
+- [Verify Augmented PDF](https://github.com/sul-dlss/heracles-etd/wiki/Verify-augmented-pdf)
 - [Fix Augmented PDF and or "Signature Pages"](https://github.com/sul-dlss/heracles-etd/wiki/Fix-Augmented-PDF-and-or-%22Signature-Pages%22)
 - [Generate Augmented PDF or "Signature Pages"](https://github.com/sul-dlss/heracles-etd/wiki/Generate-augmented-PDF-or-SignaturePage)
 - [Failure to create augmented PDF](https://github.com/sul-dlss/heracles-etd/wiki/Failure-to-create-augmented-PDF)
