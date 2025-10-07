@@ -37,14 +37,15 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 - [Stakeholder communications](https://github.com/sul-dlss/heracles-etd/wiki/Stakeholder-communications)
 - [Workgroup management](https://github.com/sul-dlss/heracles-etd/wiki/Workgroup-management)
 - [Creating a DOI for an ETD submitted prior to 18 Sept 2025](https://github.com/sul-dlss/heracles-etd/wiki/Creating-a-DOI-for-an-ETD-submitted-prior-to-18-September-2025) - requires other staff assistance
-- Accommodating author name change requests
-- 
+
+
 
 ## Remediation
 
 ### Do-able by Service Manager
 
 - [Re-post ETD per Registrar request](https://github.com/sul-dlss/heracles-etd/wiki/Re-post-ETD-per-Registrar-request-in-prod-or-in-test)
+- Accommodating author name change requests
 - [Adding readers to an ETD submission](https://github.com/sul-dlss/heracles-etd/wiki/Adding-readers-to-an-ETD-submission)
 
 ### Requires Dev Help
