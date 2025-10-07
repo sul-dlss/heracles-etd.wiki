@@ -47,6 +47,8 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 - [Re-post ETD per Registrar request](https://github.com/sul-dlss/heracles-etd/wiki/Re-post-ETD-per-Registrar-request-in-prod-or-in-test)
 - Accommodating author name change requests
 - [Adding readers to an ETD submission](https://github.com/sul-dlss/heracles-etd/wiki/Adding-readers-to-an-ETD-submission)
+- Editing the ETD production DB
+- 
 
 ### Requires Dev Help
 
