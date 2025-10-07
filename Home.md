@@ -48,7 +48,7 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 - [Accommodating author name change requests](https://github.com/sul-dlss/heracles-etd/wiki/Accommodating-author-name-change-requests)
 - [Adding readers to an ETD submission](https://github.com/sul-dlss/heracles-etd/wiki/Adding-readers-to-an-ETD-submission)
 - [Editing the ETD production DB](https://github.com/sul-dlss/heracles-etd/wiki/Editing-the-ETD-production-DB)
-- [ETD embargo change requests](
+- [ETD embargo change requests](https://github.com/sul-dlss/heracles-etd/wiki/ETD-embargo-change-requests)
 
 ### Requires Dev Help
 
