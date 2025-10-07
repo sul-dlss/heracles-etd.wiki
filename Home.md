@@ -37,6 +37,8 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 - [Stakeholder communications](https://github.com/sul-dlss/heracles-etd/wiki/Stakeholder-communications)
 - [Workgroup management](https://github.com/sul-dlss/heracles-etd/wiki/Workgroup-management)
 - [Creating a DOI for an ETD submitted prior to 18 Sept 2025](https://github.com/sul-dlss/heracles-etd/wiki/Creating-a-DOI-for-an-ETD-submitted-prior-to-18-September-2025) - requires other staff assistance
+- Accommodating author name change requests
+- 
 
 ## Remediation
 
