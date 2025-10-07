@@ -4,5 +4,5 @@ In August 2020, several Stanford stakeholders for the ETD program met to discuss
 
 ## Stakeholder communication guidelines
 
-<img width="886" height="946" alt="Screenshot 2025-09-15 at 2 41 04 PM" src="https://github.com/user-attachments/assets/3a523d7f-2773-4d85-8d96-830c9c938893" />
-<img width="886" height="464" alt="Screenshot 2025-09-15 at 2 41 22 PM" src="https://github.com/user-attachments/assets/d51087af-b33e-496a-addd-89e73ef4637e" />
+![Screenshot 2025-10-07 at 3 40 50 PM](https://github.com/user-attachments/assets/ffd193d8-6338-4b33-86d8-69acc75f16d2)
+![Screenshot 2025-10-07 at 3 41 17 PM](https://github.com/user-attachments/assets/ebde3a4c-f0be-48c8-87a9-4eaf0295d963)
