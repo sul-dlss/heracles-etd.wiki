@@ -6,7 +6,7 @@ When an author requests extension or lifting of an ETD embargo, this change can 
 * **the ETD must be accessioned**
 * **for an extension, remember that the maximum combined duration of any embargo - by policy - is two years, unless petitioned by the author and approved by the Committee on Graduate Studies Subcommittee on Exceptions**
 
-See [ETD Embargo Policies](https://consul.stanford.edu/spaces/ETD/pages/136249368/ETD+Embargo+Policies).
+For more details, see [ETD Embargo Policies](https://consul.stanford.edu/spaces/ETD/pages/136249368/ETD+Embargo+Policies).
 
 ## How to complete an embargo change
 _Reminder: if you are extending an embargo beyond the total 2-year duration allowed, you must make sure the extension has been approved by the Committee on Graduate Studies Subcommittee on Exceptions._
