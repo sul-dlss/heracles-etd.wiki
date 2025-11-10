@@ -40,4 +40,7 @@ The [main wiki](https://github.com/sul-dlss/heracles-etd/wiki) for this github r
   * By dissertation ID, as in this example: https://etd.stanford.edu/submit/0000008099
   * By ETD druid, as in this example: https://etd.stanford.edu/submit/druid:zx757td6773
 
+### Testing environment
+* When partnering with developers it is sometimes necessary to create a dummy ETD submission. This can be done by going to https://sul-hydra-etd-qa.stanford.edu/admin/submissions and then selecting the "Create Dummy Submission" button.
+
 ### [Key contacts](https://consul.stanford.edu/display/ETD/Key+Staff+and+Roles)
