@@ -50,6 +50,7 @@ Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_e
 - [Editing the ETD production DB](https://github.com/sul-dlss/heracles-etd/wiki/Editing-the-ETD-production-DB)
 - [ETD embargo change requests](https://github.com/sul-dlss/heracles-etd/wiki/ETD-embargo-change-requests)
 - [Re-post ETD per Registrar request](https://github.com/sul-dlss/heracles-etd/wiki/Re-post-ETD-per-Registrar-request-in-prod-or-in-test)
+- [Checking on a blank abstract error in production](https://github.com/sul-dlss/heracles-etd/wiki/Blank-Abstract-Error)
 
 ### Requires Dev Help
 
