@@ -18,4 +18,6 @@ s.submitted_to_registrar
 
 If there is an abstract, no remediation action should be needed. If there is no abstract and it has been submitted to the registrar, this might warrant some remediation.
 
-You can also verify in the admin interface: https://etd.stanford.edu/admin/submissions
+You can also verify these details in the admin interface: https://etd.stanford.edu/admin/submissions
+
+Search by the dissertation id, then click on the id (in the first column of the table) to view the details in the admin interface (including the presence of the abstract, if has been submitted to the registrar, and if it has been approved).  You can also click the druid to see the object in Argo or the dissertation id to see the ETD view.
