@@ -17,3 +17,5 @@ s.submitted_to_registrar
 ```
 
 If there is an abstract, no remediation action should be needed. If there is no abstract and it has been submitted to the registrar, this might warrant some remediation.
+
+You can also verify in the admin interface: https://etd.stanford.edu/admin/submissions
