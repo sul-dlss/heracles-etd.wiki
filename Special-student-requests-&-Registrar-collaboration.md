@@ -6,7 +6,7 @@ When an ETD author has an issue — especially, but not exclusively about reques
   * They can petition the Committee on Graduate Studies Subcommittee on Exceptions for an extension accompanied by the reason for the request.
     * When approved, the ETD service manager should follow the [ETD embargo change requests](https://github.com/sul-dlss/heracles-etd/wiki/ETD-embargo-change-requests) guidance.
     * Special note: This is an infrequent occurrence, but it can happen that an embargo is reinstituted after it has expired. If this is the case, it is possible that Proquest has harvested the ETD for display already. 
-      * First, search [Proquest dissertations](https://searchworks.stanford.edu/view/10764096) to see if the ETD is online.
+      * First, search [Proquest dissertations](https://searchworks.stanford.edu/view/10764096) to see if the ETD is online. If not online:
       * Next, contact Proquest at: [disspub@proquest.com](mailto:disspub@proquest.com), to inquire if the ETD has been harvested, but is being processed for online availability.
       * NOTE: If the embargo is being reinstated -- but NOT due to a publisher request -- it is possible that Proquest may charge a fee. Make sure you validate this with Proquest, and work with the Registrar to determine who is going to pay the fee. One assumes the author would need to -- but this has never actually occurred. Proquest once waived their fee for this years ago, and the situation has never occurred again.
   * They can provide a copy of the publisher’s request to pull-back (aka "takedown") the dissertation which comes to SUL for processing by the ETD service manager:
