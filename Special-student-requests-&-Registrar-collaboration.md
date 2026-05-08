@@ -9,5 +9,5 @@ When an ETD author has an issue — especially, but not exclusively about reques
       * First, search [Proquest dissertations](https://searchworks.stanford.edu/view/10764096) to see if the ETD is online. If not online:
       * Next, contact Proquest at: [disspub@proquest.com](mailto:disspub@proquest.com), to inquire if the ETD has been harvested, but is being processed for online availability.
       * NOTE: If the embargo is being reinstated -- but NOT due to a publisher request -- it is possible that Proquest may charge a fee. Make sure you validate this with Proquest, and work with the Registrar to determine who is going to pay the fee. One assumes the author would need to -- but this has never actually occurred. Proquest once waived their fee for this years ago, and the situation has never occurred again.
-  * They can provide a copy of the publisher’s request to pullback the dissertation which comes to SUL for processing by the ETD service manager. In this case follow the pullback instructions in the documentation.
+  * They can provide a copy of the publisher’s request to pullback the dissertation which comes to SUL for processing by the ETD service manager. In this case follow the [pullback process steps](https://docs.google.com/document/d/1EEGLkifgKm4Ktec1Hxw2HVASmYAzohFjT-IQ3KqzhtU/edit?usp=sharing).
     
