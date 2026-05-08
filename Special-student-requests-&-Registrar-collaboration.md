@@ -5,13 +5,9 @@ When an ETD author has an issue — especially, but not exclusively about reques
 * If an ETD author is requesting an exception to the 2-year embargo limit they have two options:
   * They can petition the Committee on Graduate Studies Subcommittee on Exceptions for an extension accompanied by the reason for the request.
     * When approved, the ETD service manager should follow the [ETD embargo change requests](https://github.com/sul-dlss/heracles-etd/wiki/ETD-embargo-change-requests) guidance.
-    * Special note: This is an infrequent occurrence, but it can happen that an embargo is reinstituted after it has expired. If this is the case, it is possible that Proquest has harvested the ETD for display already. 
+    * Special note: This is an infrequent occurrence, but it can happen that an embargo is reinstated after it has expired. If this is the case, it is possible that Proquest has harvested the ETD for display already. 
       * First, search [Proquest dissertations](https://searchworks.stanford.edu/view/10764096) to see if the ETD is online. If not online:
       * Next, contact Proquest at: [disspub@proquest.com](mailto:disspub@proquest.com), to inquire if the ETD has been harvested, but is being processed for online availability.
       * NOTE: If the embargo is being reinstated -- but NOT due to a publisher request -- it is possible that Proquest may charge a fee. Make sure you validate this with Proquest, and work with the Registrar to determine who is going to pay the fee. One assumes the author would need to -- but this has never actually occurred. Proquest once waived their fee for this years ago, and the situation has never occurred again.
-  * They can provide a copy of the publisher’s request to pull-back (aka "takedown") the dissertation which comes to SUL for processing by the ETD service manager:
-    * Forward the request via email to the SUL Scholarly Communications Director for approval.
-    * Document the request by creating a [heracles-etd ticket](https://github.com/sul-dlss/heracles-etd/issues), and assign it to the appropriate SDR staff member.
-    * Log the action in the [ETD Takedown Request Log](https://consul.stanford.edu/spaces/ETD/pages/139463238/ETD+Takedown+Request+Log).
-    * Save any related documentation in the [ETD special remediation requests folder](https://drive.google.com/drive/folders/194DKfdkNdFR5qYXoPB637oWRe_gs4TIG?usp=drive_link).
-    * Contact Proquest if needed; see [ETD Takedown Request Procedure for Proquest](https://consul.stanford.edu/spaces/ETD/pages/156205729/ETD+Takedown+Request+Procedure+for+Proquest). This would be necessary only if the ETD embargo had already expired and Proquest had already harvested the ETD for display.
+  * They can provide a copy of the publisher’s request to pullback the dissertation which comes to SUL for processing by the ETD service manager. In this case follow the pullback instructions in the documentation.
+    
