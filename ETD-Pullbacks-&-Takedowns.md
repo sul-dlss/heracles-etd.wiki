@@ -16,7 +16,11 @@ Once approved, the ETD service manager takes the following actions to insure onl
   * Note 1: If the ETD is embargoed, the embargo must expire in order for it to be removed. An easy way to proceed is to set the embargo to expire the next day with "new" rights that are also citation-only.
   * Note 2: an outstanding issue is that the ETD record in SearchWorks will still display with a flag indicating the item is available online. SearchWorks feedback has been filed for this issue which can hopefully be addressed in a future SearchWorks work cycle.
 
+<img width="884" height="445" alt="Screenshot 2026-05-19 at 4 38 28 PM" src="https://github.com/user-attachments/assets/532eb8ae-cb8b-4a69-a4ae-596f2f0330e8" />
 
+***
+
+<img width="884" height="445" alt="Screenshot 2026-05-19 at 4 38 46 PM" src="https://github.com/user-attachments/assets/ee7ae4f3-b3ce-476d-9f46-e51b04d43635" />
 
 
 
