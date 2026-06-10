@@ -1,7 +1,7 @@
 Related:
 * [ETD Pullback & Takedown Log for ETD Service Manager](https://consul.stanford.edu/spaces/ETD/pages/139463238/ETD+Pullback+Takedown+Log+for+ETD+Service+Manager)
 * [ETD Pullback Log for Rochelle Lundy](https://docs.google.com/spreadsheets/d/1B3NbcWZeDrHbc8Kq7CfVRwRTh21S7q83NsjCv3wsDs4/edit?usp=sharing)
-* [ETD special remediation requests (pullbacks, troubleshooting, etc.)](https://drive.google.com/drive/folders/194DKfdkNdFR5qYXoPB637oWRe_gs4TIG?usp=sharing) - this is where to maintain documentation re specific ETDs to supplement specific Github tickets [ETD Pullback & Takedown Log for ETD Service Manager](https://consul.stanford.edu/spaces/ETD/pages/139463238/ETD+Pullback+Takedown+Log)
+* [ETD special remediation requests (pullbacks, troubleshooting, etc.)](https://drive.google.com/drive/folders/194DKfdkNdFR5qYXoPB637oWRe_gs4TIG?usp=sharing) - this is where to maintain documentation re specific ETDs to supplement specific Github tickets 
 ## Definitions
 The terms defined below, “pullback” and “takedown,” were not used uniformly up until 2026. This has resulted in confusion for previously documented pullbacks and takedowns. Going forward (starting in 2026), terms used should adhere to the definitions listed below for clarity.
 ### Pullback
