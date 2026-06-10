@@ -13,7 +13,7 @@ NOTE: From  Fall 2009 when the ETD service commenced, through Fall 2018 - term c
 - For "Label" enter the quarter (Winter, Spring, Summer or Fall) and the year
 - Leave "Description" blank - although this is available for use if a need surfaces
 - For "Start Date" - enter the calendar date that is the first day of classes for the quarter. The time should be 00:00. (Note the 24-hr clock)
-- For "End Date" - enter the calendar date that is the day before the first day of classes for the next quarter. The time should be 23:59. (Note the 24-hr clock)
+- For "End Date" - enter the calendar date that is the day before the first day of classes for the **next quarter**. The time should be 23:59. (Note the 24-hr clock)
 - Click on "Create Report" to save report
 
 ### Example
