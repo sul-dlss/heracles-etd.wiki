@@ -1,4 +1,4 @@
-See [ETD Pullback & Takedown Log](https://consul.stanford.edu/spaces/ETD/pages/139463238/ETD+Pullback+Takedown+Log)
+See [ETD Pullback & Takedown Log for ETD Service Manager](https://consul.stanford.edu/spaces/ETD/pages/139463238/ETD+Pullback+Takedown+Log)
 ## Definitions
 The terms defined below, “pullback” and “takedown,” were not used uniformly up until 2026. This has resulted in confusion for previously documented pullbacks and takedowns. Going forward (starting in 2026), terms used should adhere to the definitions listed below for clarity.
 ### Pullback
