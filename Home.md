@@ -22,7 +22,7 @@ An ETD is initiated by an HTTP POST (using SOAP!) from PeopleSoft. The data from
 Heracles ETD is the successor to [Hydra ETD](https://github.com/sul-dlss/hydra_etd) which was retired in September 2025. This change was made at the time of the GUI re-write to provide a clean, maintainable codebase.
 
 - [README](https://github.com/sul-dlss/heracles-etd/blob/master/README.md)
-- [ETD Devops Docs](https://github.com/sul-dlss/DevOpsDocs/tree/master/projects/etd/heracles-etd)
+- [ETD Devops Docs](https://github.com/sul-dlss/DevOpsDocs/tree/master/projects/etd/)
 - [Working with an ETD](https://github.com/sul-dlss/heracles-etd/wiki/Working-with-an-ETD)
 
 ## Workflows
