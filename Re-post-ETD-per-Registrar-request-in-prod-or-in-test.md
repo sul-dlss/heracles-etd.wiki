@@ -4,6 +4,8 @@ Do-able by ETD Service Manager.
 
 Sometimes the Registrar will request that an ETD be reposted; usually in prod but sometimes in test.
 
+It is important to note that we reset reader approval when we repost to the registrar. The registrar is able to manually reset reader approval when needed.
+
 ## Repost Steps
 
 Go to: https://etd.stanford.edu/admin/submissions (or in test: https://etd-test.stanford.edu/admin/submissions)
