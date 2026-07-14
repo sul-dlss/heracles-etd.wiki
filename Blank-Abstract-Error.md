@@ -26,7 +26,10 @@ If there is an abstract, no remediation action should be needed. If there is no 
 * Next, manually trigger the "Create a MARC record" job by pressing the "OK" button as depicted in the screenshot below. 
 * The button is shown next to the "Edit" button when viewing submission details. When clicked, it shows confirmation, and when the job is queued, it shows a message. See below for an example:
 
-<img width="764" height="285" alt="Screenshot 2026-07-14 at 9 05 13 AM" src="https://github.com/user-attachments/assets/18628b65-e27c-40c4-93ed-04e56c125d87" />
+<img width="991" height="502" alt="Screenshot 2026-07-14 at 9 59 26 AM" src="https://github.com/user-attachments/assets/79f2b436-2d8c-477c-b9cd-f7a757aea0ae" />
+
+<img width="991" height="363" alt="Screenshot 2026-07-14 at 9 55 37 AM" src="https://github.com/user-attachments/assets/4ed1b383-761b-445d-9c4b-3b8380364d83" />
+
 
 * Note, this button will only be shown if the reader/registrar approvals are incomplete, and there isn't already a catalog ID in the ETD database.
 
