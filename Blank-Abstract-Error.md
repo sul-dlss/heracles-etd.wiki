@@ -20,7 +20,7 @@ If there is an abstract, no remediation action should be needed. If there is no 
 
 * The ETD service manager can manually edit the ETD in the admin UI to add the abstract. 
 
-<img width="2070" height="305" alt="Screenshot 2026-07-14 at 9 47 09 AM" src="https://github.com/user-attachments/assets/2b7afcba-f394-441d-b95c-8dfcb9465ae9" />
+<img width="991" height="123" alt="Screenshot 2026-07-14 at 9 58 31 AM" src="https://github.com/user-attachments/assets/4cad9186-4ff6-4ad2-8019-935795687797" />
 
 * By standing agreement with the Registrar for missing abstarcts, find the abstract in the body of the ETD PDF and copy/paste it into the abstract field in the admin database.
 * Next, manually trigger the "Create a MARC record" job by pressing the "OK" button as depicted in the screenshot below. 
