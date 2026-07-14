@@ -19,9 +19,14 @@ If there is an abstract, no remediation action should be needed. If there is no 
 # How to Remediate the Errors
 
 * The ETD service manager can manually edit the ETD in the admin UI to add the abstract. 
-* By agreement with the Registrar, find the abstract in the body of the ETD PDF and copy/paste it into the abstract field in the admin database.
+
+<img width="2070" height="305" alt="Screenshot 2026-07-14 at 9 47 09 AM" src="https://github.com/user-attachments/assets/2b7afcba-f394-441d-b95c-8dfcb9465ae9" />
+
+* By standing agreement with the Registrar for missing abstarcts, find the abstract in the body of the ETD PDF and copy/paste it into the abstract field in the admin database.
 * Next, manually trigger the "Create a MARC record" job by pressing the "OK" button as depicted in the screenshot below. 
+
+<img width="764" height="285" alt="Screenshot 2026-07-14 at 9 05 13 AM" src="https://github.com/user-attachments/assets/18628b65-e27c-40c4-93ed-04e56c125d87" />
+
 * Note, this button will only be shown if the reader/registrar approvals are incomplete, and there isn't already a catalog ID in the ETD database.
 * The button is shown next to the "Edit" button when viewing submission details. When clicked, it shows confirmation, and when the job is queued, it shows a message. See below for an example:
 
-<img width="764" height="285" alt="Screenshot 2026-07-14 at 9 05 13 AM" src="https://github.com/user-attachments/assets/af97d146-6aa4-457e-a1c0-b2533bf7a456" />
