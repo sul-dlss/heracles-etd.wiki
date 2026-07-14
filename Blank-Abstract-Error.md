@@ -1,23 +1,27 @@
+# Blank Abstract Error Description
+
 Users should not be able to save an ETD with a blank abstract, but this sometimes appears to occur, which generates an HB alert like this as a warning: https://app.honeybadger.io/projects/55164/faults/128474364/01KKKRE6AZ8WNNW7BNV44WNTKM
 
 This doesn't mean that an actual error occurred, the HB alert is meant as a notice that something might be amiss.  We have spent time trying to figure how this is happening, because it should not be possible, but it still seems to occur periodically.
 
 If it occurs:
 
-- find the disseration_id in the HB alert - it will be in the URL that triggered the error and also in the HB context
-- go to the rails console for ETD prod and check the status of the dissertation to verify if there is an abstract.  you can also verify if it has been submitted to the registrar
+- Find the disseration_id in the HB alert - it will be in the URL that triggered the error and also in the HB context.
+- Go to the ETD database (https://etd.stanford.edu/admin/submissions) and check the status of the dissertation to verify if there is an abstract.
+- To do this, search by the dissertation id, then click on the id (in the first column of the table) to view the details in the admin interface (including the presence of the abstract, if has been submitted to the registrar, and if it has been approved).  You can also click the druid to see the object in Argo or the dissertation id to see the ETD view.
 
-e.g.
-```
-s=Submission.find_by(dissertation_id:'0000012300')
-s.abstract
-=> "Autonomous vehicles have demonstrated....."
-s.submitted_to_registrar
-=> "true"
-```
+If there is an abstract, no remediation action should be needed. If there is no abstract and it has been submitted to the registrar, this will require remediation, as outlined below.
 
-If there is an abstract, no remediation action should be needed. If there is no abstract and it has been submitted to the registrar, this might warrant some remediation.
+# Problems to Remediate
+* The ETD has no abstract.
+* The ETD errors out and can't move to the "create stub Marc record" step. 
 
-You can also verify these details in the admin interface: https://etd.stanford.edu/admin/submissions
+# How to Remediate the Errors
 
-Search by the dissertation id, then click on the id (in the first column of the table) to view the details in the admin interface (including the presence of the abstract, if has been submitted to the registrar, and if it has been approved).  You can also click the druid to see the object in Argo or the dissertation id to see the ETD view.
+* The ETD service manager can manually edit the ETD in the admin UI to add the abstract. 
+* By agreement with the Registrar, find the abstract in the body of the ETD PDF and copy/paste it into the abstract field in the admin database.
+* Next, manually trigger the "Create a MARC record" job by pressing the "OK" button as depicted in the screenshot below. 
+* Note, this button will only be shown if the reader/registrar approvals are incomplete, and there isn't already a catalog ID in the ETD database.
+* The button is shown next to the "Edit" button when viewing submission details. When clicked, it shows confirmation, and when the job is queued, it shows a message. See below for an example:
+
+<img width="764" height="285" alt="Screenshot 2026-07-14 at 9 05 13 AM" src="https://github.com/user-attachments/assets/af97d146-6aa4-457e-a1c0-b2533bf7a456" />
