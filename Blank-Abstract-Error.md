@@ -22,7 +22,7 @@ If there is an abstract, no remediation action should be needed. If there is no 
 
 <img width="991" height="123" alt="Screenshot 2026-07-14 at 9 58 31 AM" src="https://github.com/user-attachments/assets/4cad9186-4ff6-4ad2-8019-935795687797" />
 
-* By standing agreement with the Registrar for missing abstarcts, find the abstract in the body of the ETD PDF and copy/paste it into the abstract field in the admin database.
+* By standing agreement with the Registrar for missing abstracts, find the abstract in the body of the ETD PDF and copy/paste it into the abstract field in the admin database.
 * Next, manually trigger the "Create a MARC record" job by pressing the "OK" button as depicted in the screenshot below. 
 * The button is shown next to the "Edit" button when viewing submission details. When clicked, it shows confirmation, and when the job is queued, it shows a message. See below for an example:
 
