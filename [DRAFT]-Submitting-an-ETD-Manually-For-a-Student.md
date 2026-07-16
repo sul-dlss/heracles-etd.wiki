@@ -72,6 +72,12 @@ submission.update!(
 - Monitor the submission in ActiveAdmin and queued work at /jobs.
 - When cataloging is complete in Folio, the normal `CatalogStatusJob` should detect this and complete accessioning as normal.
 
+9. You can verify if we are still waiting on the cataloger:
+
+```
+FolioChecker.cataloged?(submission:) # false means cataloger hasn't done anything yet, true means they are done, and the automated schedule job should pick it up and start accessioning soon
+```
+
 ## The Registrar Is Not Involved
 
 This requires more work, as you need to create the submission and provide the approvals manually.
@@ -130,7 +136,49 @@ submission.save!
 
 Important metadata notes:
 - Names should be "Last, First".
-- `schoolname` must match one of the values recognized by the MARC generator; otherwise catalog-record creation will fail. The accepted map is in [app/services/marc/stub_record_generator.rb (line 41)](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/marc/stub_record_generator.rb#L41-L49).
+- `schoolname` must match one of the values recognized by the MARC generator; otherwise catalog-record creation will fail. The accepted map is in [stub record generator](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/marc/stub_record_generator.rb#L41-L49).
 - For a dissertation, `degree` must be one of `Ph.D.`, `JSD`, `DMA`, or `Engineering`, because [signature-page generation](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/signature_page_service.rb#L5-L10) uses an exact lookup.
 
 2. Look to the section above about what to do the if registrar is involved.  Follow Steps 5-7 as described.
+
+3. If we do not expect the registrar to post the reader approvals as normal, but we are sure they are done, set them manually via ActiveAdmin https://etd.stanford.edu/admin/submissions/DISSERTATION_ID or via the Rails console.  The fields and values to set are:
+
+- Reader approval: 'Approved'
+- Last reader action at: current date
+- Reader comment: 'none'
+- Registrar approval: 'Approved'
+- Last registrar action at: current date
+- Registrar comment: 'manually set'
+
+Save the submission.
+
+4. Create the embargo and stub marc records on the Rails console:
+
+```
+submission.reload
+
+submission.submitted? # should be true
+submission.ready_for_cataloging? # should be true
+submission.stub_record_written? # should be false
+
+CreateEmbargo.call(submission.druid, submission.embargo_release_date)
+CreateStubMarcRecordJob.perform_later(submission.druid)
+```
+
+The last step writes to Folio, waits for import, stores catalog_record_job_id and folio_instance_hrid, timestamps ils_record_created_at, and updates the SDR catalog link. It can take several minutes, so perform_later is preferable.
+
+5. Verify job completion:
+
+```
+submission.reload.attributes.slice(
+  "catalog_record_job_id",
+  "folio_instance_hrid",
+  "ils_record_created_at"
+)
+```
+
+6. Now the cataloger needs to complete the catalog record in Folio, which will start accessioning via the normal process via `CatalogStatusJob` once an hour.  You can verify if we are still waiting on the cataloger:
+
+```
+FolioChecker.cataloged?(submission:) # false means cataloger hasn't done anything yet, true means they are done, and the automated schedule job should pick it up and start accessioning soon
+```
