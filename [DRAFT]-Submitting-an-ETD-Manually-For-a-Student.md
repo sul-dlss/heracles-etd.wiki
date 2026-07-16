@@ -32,7 +32,10 @@ Important metadata notes:
 - `schoolname` must match one of the values recognized by the MARC generator; otherwise catalog-record creation will fail. The accepted map is in [stub record generator](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/marc/stub_record_generator.rb#L41-L49).
 - For a dissertation, `degree` must be one of `Ph.D.`, `JSD`, `DMA`, or `Engineering`, because [signature-page generation](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/signature_page_service.rb#L5-L10) uses an exact lookup.
 
-- readers
+Readers (see https://github.com/sul-dlss/heracles-etd/blob/main/app/models/reader.rb for allowed values for the roles):
+- name (last, first)
+- sunetid
+- readerrole
 
 ### Student Provided Fields
 
