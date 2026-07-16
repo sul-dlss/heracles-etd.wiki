@@ -1,5 +1,5 @@
 ## Overview 
-This process describes how you can manually submit an ETD as if you were the student.  To complete this process, you will need some minimum required metadata, the original PDFs, and access to the Rails console.  The actual steps require depend on if the Registrar will be able to start the process as normal, which creates the initial dissertation "submission" in our database.  If not, you will have to do this manually via ActiveAdmin and the Rails console.  Both are described below.
+This process describes how you can manually submit an ETD as if you were the student.  To complete this process, you will need some minimum required metadata, the original PDFs, and access to the Rails console.  The actual steps required depend on if the Registrar will be able to start the process as normal, which creates the initial dissertation "submission" in our database.  If not, you will have to do this manually via ActiveAdmin and the Rails console.  Both are described below.
 
 ## Required Metadata
 
