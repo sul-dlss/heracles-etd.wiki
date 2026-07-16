@@ -82,7 +82,7 @@ FolioChecker.cataloged?(submission:) # false means cataloger hasn't done anythin
 
 This requires more work, as you need to create the submission and provide the approvals manually.
 
-1. Collect the required metadata (see section below), and then create the submission.  You can create the initial submission via ActiveAdmin at https://etd-stage.stanford.edu/admin/submissions/new, but there are some actions/fields that must be set on the Rails console, so it might be easier just to do everything at once on the Rails console as shown below.
+1. Collect the required metadata (see section above), and then create the submission.  You can create the initial submission via ActiveAdmin at https://etd-stage.stanford.edu/admin/submissions/new, but there are some actions/fields that must be set on the Rails console, so it might be easier just to do everything at once on the Rails console as shown below.
 
 ```
 dissertation_id = "REAL_DISSERTATION_ID"
