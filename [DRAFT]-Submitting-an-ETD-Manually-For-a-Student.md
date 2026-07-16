@@ -1,6 +1,51 @@
 ## Overview 
 This process describes how you can manually submit an ETD as if you were the student.  To complete this process, you will need some minimum required metadata, the original PDFs, and access to the Rails console.  The actual steps require depend on if the Registrar will be able to start the process as normal, which creates the initial dissertation "submission" in our database.  If not, you will have to do this manually via ActiveAdmin and/or the Rails console.  Both are described below.
 
+## Required Metadata
+
+In order for an ETD to be submitted, metadata and PDFs are required. Some of this metadata is normally provided by the initial PeopleSoft post from the registrar, and some is provided by the student.  If the registrar is involved as normal, they will need to provide the initial information as they normally do, if they are not involved, we will need it to create the submission database record manually.
+
+### Registrar Provided Fields
+
+The following table shows the fields normally provided by the registrar (as documented in the [Submission model](https://github.com/sul-dlss/heracles-etd/blob/main/app/models/submission.rb#L10)) and which ones are required by the model or downstream processing shown with an asterix:
+
+- dissertation_id*
+- title*
+- etd_type* (from type field, must be either "Thesis" or "Dissertation")
+- sunetid*
+- ps_career (from career)
+- department* (from program)
+- degree*
+- major (from plan)
+- degree*
+- ps_subplan
+- provost* (from vpname)
+- name*
+- sub*
+- documentaccess
+- univid
+- degreeconfyr*
+- schoolname*
+
+Important metadata notes:
+- Names should be "Last, First".
+- `schoolname` must match one of the values recognized by the MARC generator; otherwise catalog-record creation will fail. The accepted map is in [stub record generator](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/marc/stub_record_generator.rb#L41-L49).
+- For a dissertation, `degree` must be one of `Ph.D.`, `JSD`, `DMA`, or `Engineering`, because [signature-page generation](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/signature_page_service.rb#L5-L10) uses an exact lookup.
+
+- readers
+
+### Student Provided Fields
+
+These are provided when the student fills in the submission form:
+
+- abstract*
+- dissertation* (PDF)
+- supplemental files (PDFs)
+- containscopyright* (boolean checkbox, can be checked or unchecked, but if checked requires permission PDF file)
+- sulicense* (boolean checkbox, must be checked)
+- cclicense* (creative commons license, which could be none, values 0-6 from drop-down)
+- embargo/external release (from drop-down, must be '1 year', '2 years', 'immediately', '6 months' or 'immediately')
+
 ## Registrar Connections As Normal
 
 This is the easier preferred pathway and more closely mimics how the application would normally work.
