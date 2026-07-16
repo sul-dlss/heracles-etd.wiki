@@ -1,5 +1,5 @@
 ## Overview 
-This process describes how you can manually submit an ETD as if you were the student.  To complete this process, you will need some minimum required metadata, the original PDFs, and access to the Rails console.  The actual steps require depend on if the Registrar will be able to start the process as normal, which creates the initial dissertation "submission" in our database.  If not, you will have to do this manually via ActiveAdmin and/or the Rails console.  Both are described below.
+This process describes how you can manually submit an ETD as if you were the student.  To complete this process, you will need some minimum required metadata, the original PDFs, and access to the Rails console.  The actual steps require depend on if the Registrar will be able to start the process as normal, which creates the initial dissertation "submission" in our database.  If not, you will have to do this manually via ActiveAdmin and the Rails console.  Both are described below.
 
 ## Required Metadata
 
@@ -128,7 +128,7 @@ FolioChecker.cataloged?(submission:) # false means cataloger hasn't done anythin
 
 This requires more work, as you need to create the submission and provide the approvals manually.
 
-1. Collect the required metadata (see section above), and then create the submission.  You can create the initial submission via ActiveAdmin at https://etd-stage.stanford.edu/admin/submissions/new, but there are some actions/fields that must be set on the Rails console, so it might be easier just to do everything at once on the Rails console as shown below.
+1. Collect the required metadata (see section above), and then create the submission.  You cannot create the initial submission via ActiveAdmin because the submission requires a druid, and the druid comes from SDR. Use the Rails console to do this as shown below.
 
 ```
 dissertation_id = "REAL_DISSERTATION_ID"
