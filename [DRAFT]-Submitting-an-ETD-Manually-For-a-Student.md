@@ -27,8 +27,7 @@ submission.update!(sunetid: proxy_sunet)
 submission.reload
 ```
 
-5. Go directly to the ETD submission page as yourself: https://etd.stanford.edu/submissions/DISSERTATION_ID/edit
-6. Finish the form:
+5. Go directly to the ETD submission page as yourself: https://etd.stanford.edu/submissions/DISSERTATION_ID/edit and finish the form:
 - Confirm citation details.
 - Enter the abstract.
 - Confirm formatting.
@@ -45,7 +44,7 @@ submission.reload
 
 Note that the outgoing PeopleSoft payload to the registrar does not contain the sunetid, so retaining your SUNETID during this operation does not send your identity as the student.
 
-7. Confirm that the application redirects to the submission status page without an error and verify success with the rails console.
+6. Confirm that the application redirects to the submission status page without an error and verify success with the rails console.
 
 ```
 submission.reload
@@ -54,7 +53,7 @@ submission.submitted_to_registrar      # => "true"
 submission.augmented_dissertation_file.attached? # => true
 ```
 
-9. Reset the SUNETID in the database back to the original student.
+7. Reset the SUNETID in the database back to the original student.
 
 ```
 student_sunet="STUDENT_SUNETID"
@@ -66,7 +65,7 @@ submission.update!(
 )
 ```
 
-10. Now the normal workflow resumes.
+8. Now the normal workflow resumes.
 
 - Wait for PeopleSoft reader and registrar approval callbacks.
 - After both readerapproval and regapproval become "Approved" in the database, PeopleSoft processing should automatically create the SDR embargo as needed and enqueue CreateStubMarcRecordJob.
@@ -132,5 +131,6 @@ submission.save!
 Important metadata notes:
 - Names should be "Last, First".
 - `schoolname` must match one of the values recognized by the MARC generator; otherwise catalog-record creation will fail. The accepted map is in [app/services/marc/stub_record_generator.rb (line 41)](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/marc/stub_record_generator.rb#L41-L49).
-- For a dissertation, degree must be one of Ph.D., JSD, DMA, or Engineering, because signature-page generation uses an exact lookup.
+- For a dissertation, `degree` must be one of `Ph.D.`, `JSD`, `DMA`, or `Engineering`, because [signature-page generation](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/signature_page_service.rb#L5-L10) uses an exact lookup.
 
+2. Look to the section above about what to do the if registrar is involved.  Follow Steps 5-7 as described.
