@@ -13,29 +13,27 @@ The following table shows the fields normally provided by the registrar (as docu
 - title*
 - etd_type* (from type field, must be either "Thesis" or "Dissertation")
 - sunetid*
-- ps_career (from career)
-- department* (from program)
+- name* (student name last, first)
+- ps_career (from PeopleSoft academic "career" field, e.g. "Graduate")
+- department* (from PeopleSoft program field)
+- degree* (see note below)
+- major (from PeopleSoft plan field)
 - degree*
-- major (from plan)
-- degree*
-- ps_subplan
-- provost* (from vpname)
-- name*
-- sub*
-- documentaccess
+- provost* (from PeopleSoft vpname field, i.e Vice Provost’s display name. Printed on the generated signature page.)
+- sub* (student’s submission deadline)
 - univid
 - degreeconfyr*
 - schoolname*
-
-Important metadata notes:
-- Names should be "Last, First".
-- `schoolname` must match one of the values recognized by the MARC generator; otherwise catalog-record creation will fail. The accepted map is in [stub record generator](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/marc/stub_record_generator.rb#L41-L49).
-- For a dissertation, `degree` must be one of `Ph.D.`, `JSD`, `DMA`, or `Engineering`, because [signature-page generation](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/signature_page_service.rb#L5-L10) uses an exact lookup.
 
 Readers (see https://github.com/sul-dlss/heracles-etd/blob/main/app/models/reader.rb for allowed values for the roles):
 - name (last, first)
 - sunetid
 - readerrole
+
+Important metadata notes:
+- Names should be "Last, First".
+- `schoolname` must match one of the values recognized by the MARC generator; otherwise catalog-record creation will fail. The accepted map is in [stub record generator](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/marc/stub_record_generator.rb#L41-L49).
+- For a dissertation, `degree` must be one of `Ph.D.`, `JSD`, `DMA`, or `Engineering`, because [signature-page generation](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/signature_page_service.rb#L5-L10) uses an exact lookup.
 
 ### Student Provided Fields
 
