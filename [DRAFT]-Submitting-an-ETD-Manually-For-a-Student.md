@@ -3,6 +3,8 @@ This process describes how you can manually submit an ETD as if you were the stu
 
 ## Registrar Connections As Normal
 
+This is the easier preferred pathway and more closely mimics how the application would normally work.
+
 1. If the registrar is able to begin the process as normal using the students SUNET, the submission record will be created in the ETD database via the normal method, (POST request to `/etds`), including new object registration with SDR.
 2. Find the dissertation by the dissertation_id
 
@@ -15,11 +17,11 @@ submission.druid.blank? # should be false
 submission.sunetid # should be the student's
 submission.orcid # should be the student's (or nil if they have none)
 ```
-3. Review the initial Registrar metadata and readers in ActiveAdmin. Confirm the title, student name, degree, school, department, year, advisors, and readers are correct.
-4. Temporarily set the SUNETID of the submissions to yourself (so you can access the submission page and complete it yourself).  You will set it back to the student once you have submitted the page.
+3. Review the initial Registrar metadata and readers in ActiveAdmin (https://etd.stanford.edu/admin/submissions). Confirm the title, student name, degree, school, department, year, advisors, and readers are correct.  These should have come from the registrar.
+4. Temporarily set the SUNETID of the submissions to yourself (so you can access the edit submission page as the student and complete it yourself).  You will set it back to the student once you have submitted the page.
 
 ```
-proxy_sunet = "your_sunet"
+proxy_sunet = "YOURSUNETID"
 
 submission.update!(sunetid: proxy_sunet)
 submission.reload
@@ -41,10 +43,9 @@ submission.reload
 - Select “Review and submit” and review the complete submission.
 - Click “Submit to Registrar” once
 
-Note that the outgoing PeopleSoft payload to the registrar does not contain sunetid, so retaining your SUNet ID during this operation does not send your identity as the student.
+Note that the outgoing PeopleSoft payload to the registrar does not contain the sunetid, so retaining your SUNETID during this operation does not send your identity as the student.
 
-7. Confirm that the application redirects to the submission status page without an error.
-8. Verify success with the rails console.
+7. Confirm that the application redirects to the submission status page without an error and verify success with the rails console.
 
 ```
 submission.reload
@@ -53,7 +54,7 @@ submission.submitted_to_registrar      # => "true"
 submission.augmented_dissertation_file.attached? # => true
 ```
 
-9. Reset the SUNETID back to the original student.
+9. Reset the SUNETID in the database back to the original student.
 
 ```
 student_sunet="STUDENT_SUNETID"
@@ -72,4 +73,64 @@ submission.update!(
 - Monitor the submission in ActiveAdmin and queued work at /jobs.
 - When cataloging is complete in Folio, the normal `CatalogStatusJob` should detect this and complete accessioning as normal.
 
+## The Registrar Is Not Involved
+
+This requires more work, as you need to create the submission and provide the approvals manually.
+
+1. Collect the required metadata (see section below), and then create the submission.  You can create the initial submission via ActiveAdmin at https://etd-stage.stanford.edu/admin/submissions/new, but there are some actions/fields that must be set on the Rails console, so it might be easier just to do everything at once on the Rails console as shown below.
+
+```
+dissertation_id = "REAL_DISSERTATION_ID"
+actual_sunet = "student_sunet"
+proxy_sunet  = "your_sunet"
+
+raise "Submission already exists" if Submission.exists?(dissertation_id:)
+
+submission = Submission.new(
+  dissertation_id:,
+  title: "Exact dissertation title",
+  etd_type: "Dissertation", # exactly "Dissertation" or "Thesis"
+  sunetid: proxy_sunet, # you will change this back to the student SUNETID later
+  name: "StudentLast, StudentFirst",
+  degree: "Ph.D.",
+  schoolname: "School of Engineering",
+  department: "Computer Science",
+  major: "Computer Science",
+  degreeconfyr: "2026",
+  provost: "Vice Provost Name",
+  ps_career: "GR",
+  ps_subplan: nil,
+  univid: "REAL_UNIVID",
+  orcid: nil
+)
+
+registered_object = RegisterService.register(submission:)
+submission.druid = registered_object.externalIdentifier
+
+readers = [
+  {
+    name: "AdvisorLast, AdvisorFirst",
+    sunetid: "advisor_sunet",
+    readerrole: "Advisor",
+    type: "int"
+  },
+  {
+    name: "ReaderLast, ReaderFirst",
+    sunetid: "reader_sunet",
+    readerrole: "Reader",
+    type: "int"
+  }
+]
+
+readers.each_with_index do |reader, index|
+  submission.readers.build(reader.merge(position: index + 1))
+end
+
+submission.save!
+```
+
+Important metadata notes:
+- Names should be "Last, First".
+- `schoolname` must match one of the values recognized by the MARC generator; otherwise catalog-record creation will fail. The accepted map is in [app/services/marc/stub_record_generator.rb (line 41)](https://github.com/sul-dlss/heracles-etd/blob/main/app/services/marc/stub_record_generator.rb#L41-L49).
+- For a dissertation, degree must be one of Ph.D., JSD, DMA, or Engineering, because signature-page generation uses an exact lookup.
 
