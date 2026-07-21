@@ -11,6 +11,7 @@ An ETD takedown request is typically communicated by Stanford University to the 
 ## Process
 ### Pullback
 * The author typically files a ServiceNow ticket which is routed to the Registrar, stating they have a publisher that doesn’t want their ETD to be made available to the public due to forthcoming publication of all or part of their ETD (including anyone with a SUNet ID, if their ETD is currently embargoed).
+* If a pullback request comes in via another channel (e.g., sdr-contact), the requester should be directed to file a ServiceNow ticket by choosing "Student Services & Academics" > "Contact Us" on the [ServiceNow page](https://stanford.service-now.com/) or by going directly to the [Student Services contact page](https://stanford.service-now.com/student_services?id=contact_student_services) to open a ticket.
 * The Registrar then directs the author to obtain a letter requesting the pullback from the publisher.
 Once the publisher letter is received from the author, the Registrar forwards the request and publisher letter to the Stanford Libraries ETD service manager. 
 * The ETD service manager forwards the request to the Stanford Libraries Director of Scholarly Communications for review and approval.
