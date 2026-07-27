@@ -6,4 +6,4 @@ Staff belonging to 3 different Stanford Libraries units are responsible for crea
 
 2. A DOI Service Manager will then email Iris Yellum at iyellum@stanford.edu (Metadata Specialist who reports to the Metadata Librarian for Electronic and Visual Resources, Metadata Department) with the druid and the DOI and cc: Greta de Groat at gdegroat@stanford.edu (Metadata Librarian for Electronic and Visual Resources, Metadata Department) and Cathy Aster at caster@stanford.edu (ETD Service Manager, DLSS) to request that the DOI be added to the MARC record, in the appropriate MARC field for the DOI identifier. Include in the request any information about time-sensitivity or expected turnaround time.
 
-3. Once the MARC update is complete, the ETD Service Manager will refresh the MODS record so that the DOI is added to the ETD in the SDR as well.
+3. Once the MARC update is complete, the ETD Service Manager will [refresh the SDR item's description from FOLIO](https://consul.stanford.edu/spaces/SDR/pages/157488756/Refreshing+descriptive+metadata+from+FOLIO) so that the DOI is added to the ETD in the SDR as well.
