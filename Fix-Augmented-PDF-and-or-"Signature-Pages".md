@@ -10,7 +10,7 @@ Note that fixing the augmentedPDF will also fix the SignaturePages for the previ
 
 ### 2. If the Augmented PDF Needs To Fixed, Correct It
 
-[Generate an augmented PDF](https://github.com/sul-dlss/heracles-etd/wiki/Generate-augmented-PDF-or-SignaturePage)
+[Generate an augmented PDF](https://github.com/sul-dlss/heracles-etd/wiki/Generate-Augmented-PDF-or-%22Signature-Pages%22)
 
 ### 3. If the ETD Is Not Yet Approved By the Registrar, You're Done!
 
