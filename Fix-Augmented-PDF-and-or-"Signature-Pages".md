@@ -33,8 +33,8 @@ workflow_status = object_client.version.status.open
 # workflow_status should be true. If it isn't, ask ETD and/or SDR service manager for help.
 
 # Follow the directions for creating an augmented PDF and verify the dissertation file and the augmented PDF
-
-# Then start accessioning
+```
+3. Then start accessioning
 ```
 StartAccessionJob.perform_now(druid)
 ```
