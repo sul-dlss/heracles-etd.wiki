@@ -1,3 +1,5 @@
+tl;dr: we don't need to do anything.
+
 If a student submits their ETD and then withdraws their application to graduate, the Registrar's Office will reject the submission. The ETD will appear in the "Registered" queue with the `regapproval` value "rejected".
 
 <img width="689" height="378" alt="Screenshot 2026-09-01 at 8 46 55 AM" src="https://github.com/user-attachments/assets/dc7a56ca-8d74-4b90-a61a-57ceb691b9f4" />
