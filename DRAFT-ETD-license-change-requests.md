@@ -13,8 +13,8 @@ Follow the [instructions for editing the production DB](https://github.com/sul-d
 | 5         | CC Attribution Non-Commercial Share Alike license    |
 | 6         | CC Attribution Non-Commercial No Derivatives license |
 
-## 2. Change the selection in Argo
-TBA
+## 2. Change the selection in Argo/SDR
+This is only necessary if the ETD has already been cataloged and accessioned. If it has not been accessioned yet, changing the selection in the ETD database should propagate the change to SDR. Follow the usual Argo procedure for changing the rights information.
 
 ## 3. Regenerate the PDF
 TBA
