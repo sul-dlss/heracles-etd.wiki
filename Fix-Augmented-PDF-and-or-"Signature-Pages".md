@@ -20,15 +20,17 @@ The ETD files are not accessioned until after the Registrar approves, so no prob
 
 Check in Argo and see if the ETD has been fully accessioned:  `https://argo.stanford.edu/view/(yer_druid_here)`.  If so
 
-1. Open for versioning in Argo (e.g. an Admin version with a comment like "Re-generated augmented PDF.  see \<github issue\>")
-2. Perform the following in the rails console
+1. Perform the following in the rails console
 
 ```ruby
 # Pull up the Cocina object and lets you confirm it's in an actionable state
 druid = 'druid:whatever'
 submission = Submission.find_by!(druid: druid)
+
+# Open the version
 object_client = Dor::Services::Client.object(druid)  
 current_version = object_client.version.current
+object_client.version.open(description: 'Re-generated augmented PDF. see <issue>')
 workflow_status = object_client.version.status.open
 # workflow_status should be true. If it isn't, ask ETD and/or SDR service manager for help.
 
