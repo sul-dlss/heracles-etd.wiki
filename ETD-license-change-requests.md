@@ -17,4 +17,4 @@ Follow the [instructions for editing the production DB](https://github.com/sul-d
 This is only necessary if the ETD has already been cataloged and accessioned. If it has not been accessioned yet, changing the selection in the ETD database should propagate the change to SDR. Follow the usual Argo procedure for changing the rights information.
 
 ## 3. Regenerate the PDF
-TBA
+See [Fix Augmented PDF instructions](https://github.com/sul-dlss/heracles-etd/wiki/Fix-Augmented-PDF-and-or-%22Signature-Pages%22).
